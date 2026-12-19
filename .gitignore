@@ -1,0 +1,15 @@
+# contracts
+contracts/out/
+contracts/cache/
+contracts/broadcast/*/31337/
+# web
+node_modules/
+apps/web/.next/
+apps/web/out/
+# env & secrets
+.env
+.env.*
+!.env.example
+*.keystore
+# misc
+.DS_Store
